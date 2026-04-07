@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="23" passed="23" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-30T18:29:08 IST" name="Default suite" finished-at="2026-03-30T18:31:26 IST" duration-ms="138566">
+    <groups>
+    </groups>
+    <test started-at="2026-03-30T18:29:08 IST" name="Default test" finished-at="2026-03-30T18:31:26 IST" duration-ms="138566">
+      <class name="com.ZRPL.Testcases.Tc_LoginPage">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:08 IST" name="setUp" finished-at="2026-03-30T18:29:12 IST" duration-ms="3951" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:12 IST" name="initObjects" finished-at="2026-03-30T18:29:12 IST" duration-ms="53" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInstitutionalEmailLogin()[pri:1, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:12 IST" name="testInstitutionalEmailLogin" description="Instituational Email Login" finished-at="2026-03-30T18:29:15 IST" duration-ms="2833" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInstitutionalEmailLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:15 IST" name="tearDown" finished-at="2026-03-30T18:29:15 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:15 IST" name="setUp" finished-at="2026-03-30T18:29:18 IST" duration-ms="2911" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:18 IST" name="initObjects" finished-at="2026-03-30T18:29:18 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testPersonalEmailLogin()[pri:2, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:18 IST" name="testPersonalEmailLogin" description="Personal Email Login" finished-at="2026-03-30T18:29:21 IST" duration-ms="2565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPersonalEmailLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:21 IST" name="tearDown" finished-at="2026-03-30T18:29:21 IST" duration-ms="327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:21 IST" name="setUp" finished-at="2026-03-30T18:29:24 IST" duration-ms="2650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:24 IST" name="initObjects" finished-at="2026-03-30T18:29:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileLogin()[pri:3, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:24 IST" name="testMobileLogin" description="Mobile Number Login" finished-at="2026-03-30T18:29:27 IST" duration-ms="3762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:27 IST" name="tearDown" finished-at="2026-03-30T18:29:28 IST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:28 IST" name="setUp" finished-at="2026-03-30T18:29:30 IST" duration-ms="2690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:30 IST" name="initObjects" finished-at="2026-03-30T18:29:30 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testGoogleLogin()[pri:4, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:30 IST" name="testGoogleLogin" description="Google Account Login" finished-at="2026-03-30T18:29:34 IST" duration-ms="3249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGoogleLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:34 IST" name="tearDown" finished-at="2026-03-30T18:29:34 IST" duration-ms="362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:34 IST" name="setUp" finished-at="2026-03-30T18:29:37 IST" duration-ms="2668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:37 IST" name="initObjects" finished-at="2026-03-30T18:29:37 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInvalidOTP()[pri:5, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:37 IST" name="testInvalidOTP" description="Invalid OTP Verification" finished-at="2026-03-30T18:29:40 IST" duration-ms="3377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidOTP -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:40 IST" name="tearDown" finished-at="2026-03-30T18:29:40 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:40 IST" name="setUp" finished-at="2026-03-30T18:29:43 IST" duration-ms="2765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:43 IST" name="initObjects" finished-at="2026-03-30T18:29:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testResendOTPBlockedUsingTimerText()[pri:6, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:43 IST" name="testResendOTPBlockedUsingTimerText" description="Resend OTP Blocked When Timer is Visible" finished-at="2026-03-30T18:29:54 IST" duration-ms="10517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResendOTPBlockedUsingTimerText -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:54 IST" name="tearDown" finished-at="2026-03-30T18:29:54 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:54 IST" name="setUp" finished-at="2026-03-30T18:29:57 IST" duration-ms="2772" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:57 IST" name="initObjects" finished-at="2026-03-30T18:29:57 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInvalidEmailFormats(java.lang.String,java.lang.String)[pri:7, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:57 IST" name="testInvalidEmailFormats" description="Email Validation Edge Cases" data-provider="invalidEmailData" finished-at="2026-03-30T18:29:59 IST" duration-ms="2103" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc@]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormats -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:59 IST" name="tearDown" finished-at="2026-03-30T18:29:59 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:29:59 IST" name="setUp" finished-at="2026-03-30T18:30:02 IST" duration-ms="2632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:02 IST" name="initObjects" finished-at="2026-03-30T18:30:02 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInvalidEmailFormats(java.lang.String,java.lang.String)[pri:7, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:02 IST" name="testInvalidEmailFormats" description="Email Validation Edge Cases" data-provider="invalidEmailData" finished-at="2026-03-30T18:30:04 IST" duration-ms="2117" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abcgmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormats -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:04 IST" name="tearDown" finished-at="2026-03-30T18:30:04 IST" duration-ms="289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:04 IST" name="setUp" finished-at="2026-03-30T18:30:07 IST" duration-ms="2666" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:07 IST" name="initObjects" finished-at="2026-03-30T18:30:07 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInvalidEmailFormats(java.lang.String,java.lang.String)[pri:7, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:07 IST" name="testInvalidEmailFormats" description="Email Validation Edge Cases" data-provider="invalidEmailData" finished-at="2026-03-30T18:30:09 IST" duration-ms="2425" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc@@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormats -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:09 IST" name="tearDown" finished-at="2026-03-30T18:30:10 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:10 IST" name="setUp" finished-at="2026-03-30T18:30:12 IST" duration-ms="2652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:12 IST" name="initObjects" finished-at="2026-03-30T18:30:12 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInvalidEmailFormats(java.lang.String,java.lang.String)[pri:7, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:12 IST" name="testInvalidEmailFormats" description="Email Validation Edge Cases" data-provider="invalidEmailData" finished-at="2026-03-30T18:30:14 IST" duration-ms="2027" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormats -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:14 IST" name="tearDown" finished-at="2026-03-30T18:30:15 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:15 IST" name="setUp" finished-at="2026-03-30T18:30:20 IST" duration-ms="4953" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:20 IST" name="initObjects" finished-at="2026-03-30T18:30:20 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInvalidEmailFormats(java.lang.String,java.lang.String)[pri:7, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:20 IST" name="testInvalidEmailFormats" description="Email Validation Edge Cases" data-provider="invalidEmailData" finished-at="2026-03-30T18:30:22 IST" duration-ms="2126" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc@.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormats -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:22 IST" name="tearDown" finished-at="2026-03-30T18:30:22 IST" duration-ms="323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:22 IST" name="setUp" finished-at="2026-03-30T18:30:25 IST" duration-ms="3371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:25 IST" name="initObjects" finished-at="2026-03-30T18:30:25 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInvalidEmailFormats(java.lang.String,java.lang.String)[pri:7, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:25 IST" name="testInvalidEmailFormats" description="Email Validation Edge Cases" data-provider="invalidEmailData" finished-at="2026-03-30T18:30:28 IST" duration-ms="2156" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc@com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormats -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:28 IST" name="tearDown" finished-at="2026-03-30T18:30:28 IST" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:28 IST" name="setUp" finished-at="2026-03-30T18:30:31 IST" duration-ms="2982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:31 IST" name="initObjects" finished-at="2026-03-30T18:30:31 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInvalidEmailFormats(java.lang.String,java.lang.String)[pri:7, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:31 IST" name="testInvalidEmailFormats" description="Email Validation Edge Cases" data-provider="invalidEmailData" finished-at="2026-03-30T18:30:33 IST" duration-ms="2195" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[   abc@gmail.com   ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormats -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:33 IST" name="tearDown" finished-at="2026-03-30T18:30:33 IST" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:33 IST" name="setUp" finished-at="2026-03-30T18:30:36 IST" duration-ms="3023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:36 IST" name="initObjects" finished-at="2026-03-30T18:30:36 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testInvalidEmailFormats(java.lang.String,java.lang.String)[pri:7, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:36 IST" name="testInvalidEmailFormats" description="Email Validation Edge Cases" data-provider="invalidEmailData" finished-at="2026-03-30T18:30:39 IST" duration-ms="2263" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc#gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormats -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:39 IST" name="tearDown" finished-at="2026-03-30T18:30:39 IST" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:39 IST" name="setUp" finished-at="2026-03-30T18:30:42 IST" duration-ms="2736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:42 IST" name="initObjects" finished-at="2026-03-30T18:30:42 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileNumberValidation(java.lang.String,java.lang.String)[pri:8, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:42 IST" name="testMobileNumberValidation" description="Mobile Number Edge Case Validation" data-provider="mobileNumberData" finished-at="2026-03-30T18:30:44 IST" duration-ms="2128" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[exactly]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileNumberValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:44 IST" name="tearDown" finished-at="2026-03-30T18:30:44 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:44 IST" name="setUp" finished-at="2026-03-30T18:30:47 IST" duration-ms="3074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:47 IST" name="initObjects" finished-at="2026-03-30T18:30:47 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileNumberValidation(java.lang.String,java.lang.String)[pri:8, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:47 IST" name="testMobileNumberValidation" description="Mobile Number Edge Case Validation" data-provider="mobileNumberData" finished-at="2026-03-30T18:30:50 IST" duration-ms="2254" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[123456789012]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[exactly]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileNumberValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:50 IST" name="tearDown" finished-at="2026-03-30T18:30:50 IST" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:50 IST" name="setUp" finished-at="2026-03-30T18:30:53 IST" duration-ms="3031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:53 IST" name="initObjects" finished-at="2026-03-30T18:30:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileNumberValidation(java.lang.String,java.lang.String)[pri:8, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:53 IST" name="testMobileNumberValidation" description="Mobile Number Edge Case Validation" data-provider="mobileNumberData" finished-at="2026-03-30T18:30:55 IST" duration-ms="2210" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5123456789]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[valid 10-digit]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileNumberValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:55 IST" name="tearDown" finished-at="2026-03-30T18:30:55 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:55 IST" name="setUp" finished-at="2026-03-30T18:30:59 IST" duration-ms="3074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:59 IST" name="initObjects" finished-at="2026-03-30T18:30:59 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileNumberValidation(java.lang.String,java.lang.String)[pri:8, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:30:59 IST" name="testMobileNumberValidation" description="Mobile Number Edge Case Validation" data-provider="mobileNumberData" finished-at="2026-03-30T18:31:01 IST" duration-ms="2195" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0123456789]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[valid 10-digit]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileNumberValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:01 IST" name="tearDown" finished-at="2026-03-30T18:31:01 IST" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:01 IST" name="setUp" finished-at="2026-03-30T18:31:04 IST" duration-ms="2570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:04 IST" name="initObjects" finished-at="2026-03-30T18:31:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileNumberValidation(java.lang.String,java.lang.String)[pri:8, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:04 IST" name="testMobileNumberValidation" description="Mobile Number Edge Case Validation" data-provider="mobileNumberData" finished-at="2026-03-30T18:31:06 IST" duration-ms="2217" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[+919876543210]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileNumberValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:06 IST" name="tearDown" finished-at="2026-03-30T18:31:06 IST" duration-ms="300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:06 IST" name="setUp" finished-at="2026-03-30T18:31:09 IST" duration-ms="2650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:09 IST" name="initObjects" finished-at="2026-03-30T18:31:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileNumberValidation(java.lang.String,java.lang.String)[pri:8, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:09 IST" name="testMobileNumberValidation" description="Mobile Number Edge Case Validation" data-provider="mobileNumberData" finished-at="2026-03-30T18:31:11 IST" duration-ms="2115" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[98765 43210]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileNumberValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:11 IST" name="tearDown" finished-at="2026-03-30T18:31:11 IST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:11 IST" name="setUp" finished-at="2026-03-30T18:31:14 IST" duration-ms="2653" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:14 IST" name="initObjects" finished-at="2026-03-30T18:31:14 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileNumberValidation(java.lang.String,java.lang.String)[pri:8, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:14 IST" name="testMobileNumberValidation" description="Mobile Number Edge Case Validation" data-provider="mobileNumberData" finished-at="2026-03-30T18:31:16 IST" duration-ms="2028" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[98abc54321]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileNumberValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:16 IST" name="tearDown" finished-at="2026-03-30T18:31:16 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:16 IST" name="setUp" finished-at="2026-03-30T18:31:19 IST" duration-ms="2621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:19 IST" name="initObjects" finished-at="2026-03-30T18:31:19 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileNumberValidation(java.lang.String,java.lang.String)[pri:8, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:19 IST" name="testMobileNumberValidation" description="Mobile Number Edge Case Validation" data-provider="mobileNumberData" finished-at="2026-03-30T18:31:21 IST" duration-ms="2208" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[98765@3210]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileNumberValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:21 IST" name="tearDown" finished-at="2026-03-30T18:31:21 IST" duration-ms="332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:21 IST" name="setUp" finished-at="2026-03-30T18:31:24 IST" duration-ms="2658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initObjects()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:24 IST" name="initObjects" finished-at="2026-03-30T18:31:24 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObjects -->
+        <test-method signature="testMobileNumberValidation(java.lang.String,java.lang.String)[pri:8, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:24 IST" name="testMobileNumberValidation" description="Mobile Number Edge Case Validation" data-provider="mobileNumberData" finished-at="2026-03-30T18:31:26 IST" duration-ms="2114" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1234567890]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[digit mobile number]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobileNumberValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ZRPL.Testcases.Tc_LoginPage@4802796d]" started-at="2026-03-30T18:31:26 IST" name="tearDown" finished-at="2026-03-30T18:31:26 IST" duration-ms="281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.ZRPL.Testcases.Tc_LoginPage -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
